@@ -53,7 +53,7 @@ class F:
                 f.write(l)
 
 
-# -------------------- SISTEMA --------------------
+
 f = F()
 CLIENTES_FILE = "clientes.csv"
 PEDIDOS_FILE = "pedidos.csv"
