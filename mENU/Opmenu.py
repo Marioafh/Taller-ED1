@@ -59,6 +59,7 @@ CLIENTES_FILE = "clientes.csv"
 PEDIDOS_FILE = "pedidos.csv"
 
 
+
 def registrar_cliente():
     nombre = input("Nombre: ")
     apellido = input("Apellido: ")
